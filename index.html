@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Thiago Santos</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Ícones -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- HEADER -->
+<header class="max-w-7xl mx-auto px-6 py-6">
+  <div class="flex justify-between items-center">
+
+    <h1 class="text-xl font-bold">Thiago Santos</h1>
+
+    <nav class="hidden md:flex gap-8 text-gray-600">
+      <a href="#">Home</a>
+      <a href="#">Sobre</a>
+      <a href="#">Projetos</a>
+      <a href="#">Contato</a>
+    </nav>
+
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+  </div>
+
+  <div id="menu" class="hidden flex-col mt-6 gap-4 md:hidden">
+    <a href="#">Home</a>
+    <a href="#">Sobre</a>
+    <a href="#">Projetos</a>
+    <a href="#">Contato</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="mt-32 px-6">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-center gap-10">
+
+    <!-- FOTO -->
+    <img src="/minha-foto.jpg"
+     class="w-40 h-40 object-cover rounded-full shadow-lg">
+
+    <!-- TEXTO -->
+    <div class="text-center md:text-left">
+
+      <h2 class="text-4xl md:text-6xl font-bold">
+        Thiago Santos
+      </h2>
+
+      <p class="mt-2 text-xl text-gray-600">
+        Desenvolvedor Front-End
+      </p>
+
+      <p class="mt-4 text-gray-500 max-w-md">
+        Sou iniciante na programação, estudando HTML, CSS e Tailwind.
+        Busco evoluir minhas habilidades e conquistar minha primeira oportunidade.
+      </p>
+
+      <div class="mt-6 flex gap-4 justify-center md:justify-start">
+        <button class="bg-[#2091F9] text-white px-6 py-2 rounded-full hover:scale-105 transition">
+          Contato
+        </button>
+
+        <button class="border px-6 py-2 rounded-full hover:scale-105 transition">
+          Projetos
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="mt-32 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold">Sobre mim</h2>
+    <p class="mt-6 text-gray-500">
+      Atualmente estou aprendendo desenvolvimento web e construindo meus primeiros projetos.
+      Tenho interesse em evoluir como desenvolvedor e trabalhar na área de tecnologia.
+    </p>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section class="mt-32 px-6">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-6 text-center">
+
+    <div class="p-6 border rounded-lg hover:shadow-xl hover:-translate-y-2 transition">
+      <i data-lucide="code" class="mx-auto text-blue-500 mb-4"></i>
+      <h3 class="font-bold">HTML</h3>
+    </div>
+
+    <div class="p-6 border rounded-lg hover:shadow-xl hover:-translate-y-2 transition">
+      <i data-lucide="paintbrush" class="mx-auto text-blue-500 mb-4"></i>
+      <h3 class="font-bold">CSS</h3>
+    </div>
+
+    <div class="p-6 border rounded-lg hover:shadow-xl hover:-translate-y-2 transition">
+      <i data-lucide="cpu" class="mx-auto text-blue-500 mb-4"></i>
+      <h3 class="font-bold">JavaScript</h3>
+    </div>
+
+    <div class="p-6 border rounded-lg hover:shadow-xl hover:-translate-y-2 transition">
+      <i data-lucide="layout" class="mx-auto text-blue-500 mb-4"></i>
+      <h3 class="font-bold">Tailwind</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="mt-32 px-6">
+  <div class="max-w-7xl mx-auto text-center">
+    <h2 class="text-3xl font-bold">Projetos</h2>
+
+    <div class="grid md:grid-cols-3 gap-6 mt-10">
+
+      <a href="https://github.com/zTigas/Meu_portfolio" target="_blank"
+         class="border p-6 rounded-lg hover:shadow-lg hover:scale-105 transition block">
+        <h3 class="font-bold">Site Figmaland</h3>
+        <p class="text-gray-500 mt-2">Projeto baseado em Figma</p>
+      </a>
+
+      <a href="https://github.com/zTigas/projeto-bibliotech" target="_blank"
+         class="border p-6 rounded-lg hover:shadow-lg hover:scale-105 transition block">
+        <h3 class="font-bold">Exercícios</h3>
+        <p class="text-gray-500 mt-2">Práticas de HTML e CSS</p>
+      </a>
+
+      <a href="https://github.com/zTigas/Figma-Project" target="_blank"
+         class="border p-6 rounded-lg hover:shadow-lg hover:scale-105 transition block">
+        <h3 class="font-bold">Projeto pessoal</h3>
+        <p class="text-gray-500 mt-2">Em desenvolvimento</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="mt-32 text-center px-6">
+  <h2 class="text-3xl font-bold">Contato</h2>
+
+  <p class="mt-6 text-gray-500">
+    Entre em contato comigo
+  </p>
+
+  <div class="mt-6">
+    <p>Email: thiagoliveirasants@gmail.com</p>
+    <p>WhatsApp: (15) 99851-4300</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-32 bg-gray-900 text-white py-12 px-6 text-center">
+  <p>© 2026 Thiago Santos - Todos os direitos reservados</p>
+</footer>
+
+<!-- JS -->
+<script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("menu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
